@@ -511,10 +511,59 @@ const calendars = [
       cleaningFee: 47,
       platformFeePercentage: 0.15
     },
-  }
-,
+  },
   {
-    name: "Cabudare",
+    name: "Comodidad a pasos del Sambil - 2 hab 2 baños",
+    estado: "Maracaibo",
+    url: "https://www.airbnb.co.ve/calendar/ical/1527183806348918468.ics?s=039c5d57644f9b3b852b362eac5fbf71",
+    esteiUrl: "https://estei.nyc3.digitaloceanspaces.com/stg/ical/349832410-stay-17624979618330213286.ics",
+    capacity: 6,
+    rooms: 3,
+    baths: 2,
+    airbnbLink: "https://airbnb.co.ve/h/alejandrasofia2",
+    esteiLink: "https://estei.app/stay/17624979618330213286/profile",
+    airbnb: {
+      pricePerNight: 41,
+      cleaningFee: 30,
+      extraGuestFeePerNight: 7,
+      maxGuestsIncluded: 1,
+      discountWeek: 0.05,
+      discountMonth: 0.15,
+      platformFeePercentage: 0.1411
+    },
+    estei: {
+      pricePerNight: 85,
+      cleaningFee: 42,
+      platformFeePercentage: 0.15
+    }
+  },
+  {
+    name: "Penthouse de Ensueño -Terraza y Vistas Panorámicas",
+    estado: "Maracaibo",
+    url: "https://www.airbnb.co.ve/calendar/ical/1067409956723404896.ics?t=8bca27bac3f34599a96939eaeb5ac70a",
+    esteiUrl: "https://api.estei.app/api/calendars/2933938144-stay-17261876211180782474.ics",
+    capacity: 8,
+    rooms: 4,
+    baths: 4,
+    airbnbLink: "http://airbnb.com/h/phzaparamcbo",
+    esteiLink: "https://estei.app/stay/17261876211180782474/profile",
+    airbnb: {
+      pricePerNight: 64,
+      cleaningFee: 40,
+      extraGuestFeePerNight: 15,
+      maxGuestsIncluded: 1,
+      discountWeek: 0.05,
+      discountMonth: 0.15,
+      platformFeePercentage: 0.1411
+    },
+    estei: {
+      pricePerNight: 155,
+      cleaningFee: 52,
+      platformFeePercentage: 0.15
+    }
+  },
+  {
+    name: "Hermosa Casa en Cabudare con Respaldo Eléctrico",
     estado: "Barquisimeto",
     url: "https://www.airbnb.com/calendar/ical/1545049910848115258.ics?t=4d5db8850d614a78bfb1e59301f7b412&locale=es-XL",
     esteiUrl: "https://api.estei.app/api/calendars/3200063677-stay-17661842698973151059.ics",

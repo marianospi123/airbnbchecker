@@ -6,12 +6,14 @@
   },
   "Penthouse de Ensueño -Terraza y Vistas Panorámicas": {
     "url": "https://www.airbnb.co.ve/calendar/ical/1067409956723404896.ics?t=8bca27bac3f34599a96939eaeb5ac70a",
-    "esteiUrl": "https://api.estei.app/api/calendars/2933938144-stay-17261876211180782474.ics"
+    "esteiUrl": "https://api.estei.app/api/calendars/2933938144-stay-17261876211180782474.ics",
+    "reservationSheetName": "Amplio & Bello PH en Mcbo, Zapara + Terraza-Vistas"
   },
   "Campiña": {
     "url": "https://www.airbnb.co.ve/calendar/ical/1332629584763087489.ics?t=12eee95405d3475684cbd59c417dedea",
     "esteiUrl": "https://estei.nyc3.digitaloceanspaces.com/stg/ical/144124055-stay-17362995794045266032.ics",
-    "bookingUrl": "https://ical.booking.com/v1/export?t=bfb84aba-49f1-4391-adec-c2c0a15d3a82"
+    "bookingUrl": "https://ical.booking.com/v1/export?t=bfb84aba-49f1-4391-adec-c2c0a15d3a82",
+    "reservationSheetName": "Amplio&Conveniente, Comodo Apto En La Campiña, CCS"
   },
   "El Bosque MCY — Bosque IV (PB con Terraza)": {
     "url": "https://www.airbnb.co.ve/calendar/ical/1572045439500125799.ics?t=d722a2fc15cc4826b41d1602defeab9f",
@@ -94,9 +96,15 @@
     "bookingUrl": "https://ical.booking.com/v1/export?t=15671fd9-9271-4a01-821f-e2542787d68a",
     "vrboUrl": "https://www.vrbo.com/icalendar/4b5bec8c0c36420d90e90ad8938dd3a0.ics?nonTentative"
   },
-  "Cabudare": {
+  "Comodidad a pasos del Sambil - 2 hab 2 baños": {
+    "url": "https://www.airbnb.co.ve/calendar/ical/1527183806348918468.ics?s=039c5d57644f9b3b852b362eac5fbf71",
+    "esteiUrl": "https://estei.nyc3.digitaloceanspaces.com/stg/ical/349832410-stay-17624979618330213286.ics",
+    "reservationSheetName": "Conveniencia-Moderno&Hermoso Apto Cerca del Sambil"
+  },
+  "Hermosa Casa en Cabudare con Respaldo Eléctrico": {
     "url": "https://www.airbnb.com/calendar/ical/1545049910848115258.ics?t=4d5db8850d614a78bfb1e59301f7b412&locale=es-XL",
-    "esteiUrl": "https://api.estei.app/api/calendars/3200063677-stay-17661842698973151059.ics"
+    "esteiUrl": "https://api.estei.app/api/calendars/3200063677-stay-17661842698973151059.ics",
+    "reservationSheetName": "Hermosa Casa Familiar en Cabudare | Terraza+Wi-Fi"
   },
   "Bqto - Aeropuerto": {
     "url": "https://www.airbnb.com/calendar/ical/1477157897191458411.ics?t=926ce559fe304df0a958b9460a7e6660&locale=es-XL",
@@ -134,7 +142,8 @@
   },
   "Bello Monte - CCS": {
     "url": "https://www.airbnb.com/calendar/ical/1779827565783286075.ics?t=8822f8196da042c6854feaa3ac997057&locale=es-XL",
-    "esteiUrl": "https://api.estei.app/api/calendars/3534477995-stay-17904011306571662139.ics"
+    "esteiUrl": "https://api.estei.app/api/calendars/3534477995-stay-17904011306571662139.ics",
+    "reservationSheetName": "Bello Monte - CCS"
   },
   "Mañongo 2 - VAL - Sambil": {
     "url": "https://www.airbnb.com/calendar/ical/1781492511681554204.ics?t=502127cdd662447eab627912ca7deb55",

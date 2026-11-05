@@ -617,6 +617,8 @@ app.get("/api/availability", async (req, res) => {
 
       try {
         const calendarSources = getCalendarSources(cal);
+        const configuredSources =
+          calendarSources.length + (cal.reservationSheetName ? 1 : 0);
         const reservas = [];
         const sourceErrors = [];
         let successfulSources = 0;
@@ -633,6 +635,49 @@ app.get("/api/availability", async (req, res) => {
             ) {
               reservas.push({ start: snapshotStart, end: snapshotEnd });
             }
+          }
+        }
+
+        if (cal.reservationSheetName) {
+          try {
+            const query = new URLSearchParams({
+              action: "reservas",
+              token: GS_TOKEN,
+              apartamento: cal.reservationSheetName,
+              mes: "",
+              ano: "",
+            });
+            const response = await fetch(`${GS_BASE}?${query.toString()}`, {
+              redirect: "follow",
+            });
+            const text = await response.text();
+            const data = safeJsonFromResponse(text);
+
+            if (!response.ok || !data.ok) {
+              throw new Error(data.error || `respondió HTTP ${response.status}`);
+            }
+
+            successfulSources += 1;
+            for (const reservation of data.reservas || []) {
+              const manualStart = new Date(reservation["Check-in"]);
+              const manualEnd = new Date(reservation["Check-out"]);
+
+              if (
+                !Number.isNaN(manualStart.getTime()) &&
+                !Number.isNaN(manualEnd.getTime()) &&
+                manualStart < manualEnd
+              ) {
+                reservas.push({
+                  start: manualStart,
+                  end: manualEnd,
+                  source: "Reservas manuales",
+                });
+              }
+            }
+          } catch (sourceError) {
+            sourceErrors.push(
+              `Reservas manuales: ${sourceError.message || "no se pudieron leer"}`
+            );
           }
         }
 
@@ -672,7 +717,7 @@ app.get("/api/availability", async (req, res) => {
           }
         }
 
-        if (calendarSources.length > 0 && successfulSources === 0) {
+        if (configuredSources > 0 && successfulSources === 0) {
           throw new Error(`No se pudo leer ningún calendario de ${cal.name}`);
         }
 

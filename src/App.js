@@ -872,7 +872,7 @@ const calendars = [
 },
 
 {
-  name: "Cabudare",
+  name: "Hermosa Casa en Cabudare con Respaldo Eléctrico",
   estado: "Barquisimeto",
   url: "https://www.airbnb.com/calendar/ical/1545049910848115258.ics?t=4d5db8850d614a78bfb1e59301f7b412&locale=es-XL",
   esteiUrl: "https://api.estei.app/api/calendars/3200063677-stay-17661842698973151059.ics",
@@ -1277,6 +1277,32 @@ function App() {
     return parseIcalReservas(text);
   }
 
+  async function getManualReservations(sheetName, aptName) {
+    if (!sheetName) return [];
+
+    const query = new URLSearchParams({ apartamento: sheetName });
+    const res = await fetch(`${BASE_URL}/api/gs/reservas?${query.toString()}`, {
+      cache: "no-store",
+    });
+    const data = await res.json();
+
+    if (!res.ok || !data.ok) {
+      throw new Error(data.error || `No se pudieron leer las reservas manuales de ${aptName}`);
+    }
+
+    return (data.reservas || [])
+      .map((reservation) => ({
+        start: new Date(reservation["Check-in"]),
+        end: new Date(reservation["Check-out"]),
+      }))
+      .filter(
+        (reservation) =>
+          !Number.isNaN(reservation.start.getTime()) &&
+          !Number.isNaN(reservation.end.getTime()) &&
+          reservation.start < reservation.end
+      );
+  }
+
   React.useEffect(() => {
     localStorage.setItem("customDiscounts", JSON.stringify(customDiscounts));
   }, [customDiscounts]);
@@ -1319,7 +1345,28 @@ function App() {
         let esteiEventsCount = 0;
 
         const calendarSources = getCalendarSources(cal);
-        configuredSources = calendarSources.length;
+        configuredSources = calendarSources.length + (cal.reservationSheetName ? 1 : 0);
+
+        if (cal.reservationSheetName) {
+          try {
+            const manualReservations = await getManualReservations(
+              cal.reservationSheetName,
+              cal.name
+            );
+            successfulSources += 1;
+            reservas = reservas.concat(
+              manualReservations.map((reservation) => ({
+                ...reservation,
+                source: "Reservas manuales",
+              }))
+            );
+          } catch (err) {
+            console.error(`Error al leer reservas manuales de ${cal.name}`, err);
+            calendarWarnings.push(
+              `No se pudieron leer las reservas manuales de ${cal.name}.`
+            );
+          }
+        }
 
         for (const source of calendarSources) {
           try {
