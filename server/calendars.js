@@ -936,6 +936,31 @@ const calendars = [
       cleaningFee: 45,
       platformFeePercentage: 0.15
     }
+  },
+  {
+    name: "Playa San Luis - Cumana",
+    estado: "Cumana",
+    url: "https://www.airbnb.com/calendar/ical/958781558824351232.ics?t=57bdb79860824d2c974e5d28296821c9",
+    esteiUrl: "https://api.estei.app/api/calendars/3923901409-stay-17931892094421340663.ics",
+    capacity: 4,
+    rooms: 2,
+    baths: 2,
+    airbnbLink: "https://airbnb.com/h/playasanluiscumana",
+    esteiLink: "https://surl.li/esteiplayasanluiscumana",
+    airbnb: {
+      pricePerNight: 70,
+      cleaningFee: 35,
+      extraGuestFeePerNight: 5,
+      maxGuestsIncluded: 2,
+      discountWeek: 0,
+      discountMonth: 0,
+      platformFeePercentage: 0.1411
+    },
+    estei: {
+      pricePerNight: 105,
+      cleaningFee: 45,
+      platformFeePercentage: 0.15
+    }
   }
 ];
 

@@ -160,5 +160,9 @@
   "Lecherias - Sol Suite 3": {
     "url": "https://www.airbnb.com/calendar/ical/1786238739261880517.ics?t=c84f6c552f45440a8bcd2cf1d4154705",
     "esteiUrl": "https://api.estei.app/api/calendars/459205470-stay-17904876045408131747.ics"
+  },
+  "Playa San Luis - Cumana": {
+    "url": "https://www.airbnb.com/calendar/ical/958781558824351232.ics?t=57bdb79860824d2c974e5d28296821c9",
+    "esteiUrl": "https://api.estei.app/api/calendars/3923901409-stay-17931892094421340663.ics"
   }
 }
