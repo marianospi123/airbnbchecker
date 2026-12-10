@@ -242,31 +242,6 @@ const calendars = [
     },
   },
   {
-    name: "Altamira 2",
-     estado: "Caracas",
-    url: "https://www.airbnb.com/calendar/ical/1376869011851689626.ics?s=143f61f625f9871c9445dd846750b66e&locale=en",
-    capacity: 6,
-    rooms: 3,
-    baths: 2,
-    airbnbLink: "airbnb.com/h/altamiraccs2",
-    esteiLink: "https://surl.li/ktbyuw",
-    airbnb: {
-      pricePerNight: 95,
-      cleaningFee: 55,
-      extraGuestFeePerNight: 5,
-      maxGuestsIncluded: 2,
-      discountWeek: 0.05,
-      discountMonth: 0.20,
-      platformFeePercentage: 0.14
-    },
-    estei: {
-      pricePerNight: 150,
-      cleaningFee: 62,
-      platformFeePercentage: 0.15
-    },
-  },
-  
-  {
     name: "Rosal 2",
      estado: "Caracas",
     url: "https://www.airbnb.com/calendar/ical/1373858155228586698.ics?s=a184d3528e9f3531fe05dad8faf344d5&locale=en",

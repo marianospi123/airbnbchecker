@@ -49,12 +49,6 @@
     "url": "https://www.airbnb.co.ve/calendar/ical/776060327262601969.ics?t=a64345489a2c4f348c395ff63710bd68",
     "esteiUrl": "https://estei.nyc3.digitaloceanspaces.com/stg/ical/730506826-stay-17332148220206977372.ics"
   },
-  "Altamira 2": {
-    "url": "https://www.airbnb.co.ve/calendar/ical/1376869011851689626.ics?t=c281310d8e364216baf4a9092f1902e7",
-    "esteiUrl": "https://estei.nyc3.digitaloceanspaces.com/stg/ical/1855016593-stay-17422034755364752882.ics",
-    "bookingUrl": "https://ical.booking.com/v1/export?t=a7dd2cb9-bc70-4a02-8c8f-0f9a857f4feb",
-    "vrboUrl": "https://www.vrbo.com/icalendar/00f6e3156c614473b127505dd6042f34.ics?nonTentative"
-  },
   "Boleita": {
     "url": "https://www.airbnb.co.ve/calendar/ical/1343681520860355629.ics?t=e5fa64d0910a476da4e4ac5b45e0a554",
     "esteiUrl": "https://estei.nyc3.digitaloceanspaces.com/stg/ical/1996747011-stay-17382856932068656972.ics",
