@@ -936,6 +936,82 @@ const calendars = [
       cleaningFee: 45,
       platformFeePercentage: 0.15
     }
+  },
+  {
+    name: "Crepúsculos - Bqto",
+    estado: "Barquisimeto",
+    url: "https://www.airbnb.com/calendar/ical/1816889209427686312.ics?t=aa5a14b399524ae2929ac9912a46320c&locale=es-XL",
+    esteiUrl: "https://api.estei.app/api/calendars/337937444-stay-17962345896511096880.ics",
+    capacity: 6,
+    rooms: 2,
+    baths: 2,
+    airbnbLink: "https://www.airbnb.com/h/crepusculosbqto",
+    esteiLink: "https://estei.app/stay/17962345896511096880/profile",
+    airbnb: {
+      pricePerNight: 65,
+      cleaningFee: 25,
+      extraGuestFeePerNight: 5,
+      maxGuestsIncluded: 3,
+      discountWeek: 0,
+      discountMonth: 0,
+      platformFeePercentage: 0.1411
+    },
+    estei: {
+      pricePerNight: 95,
+      cleaningFee: 35,
+      platformFeePercentage: 0.15
+    },
+    observaciones: "Respaldo eléctrico con inversor."
+  },
+  {
+    name: "La Boyera - CCS",
+    estado: "Caracas",
+    url: "https://www.airbnb.com/calendar/ical/1824201650695522340.ics?t=0a0a622e2a7f4cf7baf11978e9477964&locale=es-419",
+    esteiUrl: "https://api.estei.app/api/calendars/1319102879-stay-17964875893141193323.ics",
+    capacity: 5,
+    rooms: 2,
+    baths: 2,
+    airbnbLink: "https://airbnb.co.ve/h/boyerahatillo",
+    esteiLink: "https://estei.app/stay/17964875893141193323/profile",
+    airbnb: {
+      pricePerNight: 130,
+      cleaningFee: 45,
+      extraGuestFeePerNight: 5,
+      maxGuestsIncluded: 1,
+      discountWeek: 0,
+      discountMonth: 0,
+      platformFeePercentage: 0.1411
+    },
+    estei: {
+      pricePerNight: 155,
+      cleaningFee: 60,
+      platformFeePercentage: 0.15
+    }
+  },
+  {
+    name: "Campo Alegre 2 - CCS",
+    estado: "Caracas",
+    url: "https://www.airbnb.com/calendar/ical/1776213789880032160.ics?t=da23c68f1efb476dae5950a0d62a410b&locale=es-419",
+    esteiUrl: "https://api.estei.app/api/calendars/3984828803-stay-17964298172174975316.ics",
+    capacity: 6,
+    rooms: 2,
+    baths: 2,
+    airbnbLink: "https://www.airbnb.com/h/campoalegre2",
+    esteiLink: "https://estei.app/stay/17964298172174975316/profile",
+    airbnb: {
+      pricePerNight: 150,
+      cleaningFee: 45,
+      extraGuestFeePerNight: 5,
+      maxGuestsIncluded: 1,
+      discountWeek: 0,
+      discountMonth: 0,
+      platformFeePercentage: 0.1411
+    },
+    estei: {
+      pricePerNight: 180,
+      cleaningFee: 60,
+      platformFeePercentage: 0.15
+    }
   }
 ];
 

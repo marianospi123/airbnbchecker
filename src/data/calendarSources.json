@@ -158,5 +158,17 @@
   "Playa San Luis - Cumana": {
     "url": "https://www.airbnb.com/calendar/ical/958781558824351232.ics?t=57bdb79860824d2c974e5d28296821c9",
     "esteiUrl": "https://api.estei.app/api/calendars/3923901409-stay-17931892094421340663.ics"
+  },
+  "Crepúsculos - Bqto": {
+    "url": "https://www.airbnb.com/calendar/ical/1816889209427686312.ics?t=aa5a14b399524ae2929ac9912a46320c&locale=es-XL",
+    "esteiUrl": "https://api.estei.app/api/calendars/337937444-stay-17962345896511096880.ics"
+  },
+  "La Boyera - CCS": {
+    "url": "https://www.airbnb.com/calendar/ical/1824201650695522340.ics?t=0a0a622e2a7f4cf7baf11978e9477964&locale=es-419",
+    "esteiUrl": "https://api.estei.app/api/calendars/1319102879-stay-17964875893141193323.ics"
+  },
+  "Campo Alegre 2 - CCS": {
+    "url": "https://www.airbnb.com/calendar/ical/1776213789880032160.ics?t=da23c68f1efb476dae5950a0d62a410b&locale=es-419",
+    "esteiUrl": "https://api.estei.app/api/calendars/3984828803-stay-17964298172174975316.ics"
   }
 }
