@@ -5,6 +5,7 @@ const cors = require("cors");
 const admin = require("firebase-admin");
 const fetch = require("node-fetch");
 const ICAL = require("ical.js");
+const { getEsteiStaySlug, fetchEsteiFallbackIcs } = require("./esteiFallback");
 const calendarFetch =
   typeof globalThis.fetch === "function" ? globalThis.fetch.bind(globalThis) : fetch;
 
@@ -497,6 +498,18 @@ app.get("/proxy", async (req, res) => {
     const result = await fetchCalendarResource(icalUrl);
 
     if (!result?.ok) {
+      const esteiSlug = getEsteiStaySlug(icalUrl);
+      if (esteiSlug) {
+        try {
+          const fallbackIcs = await fetchEsteiFallbackIcs(esteiSlug, fetchWithTimeout);
+          res.set("Cache-Control", "no-store, no-cache, must-revalidate");
+          res.set("X-Calendar-Fallback", "estei-public-availability");
+          return res.type("text/calendar").send(fallbackIcs);
+        } catch (fallbackError) {
+          console.warn("Falló el respaldo de Estéi:", fallbackError.message);
+        }
+      }
+
       console.warn("El proveedor rechazó el calendario", {
         host: new URL(icalUrl).hostname,
         attempts: result?.attempts || [],
