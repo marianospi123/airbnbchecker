@@ -1012,6 +1012,31 @@ const calendars = [
       cleaningFee: 60,
       platformFeePercentage: 0.15
     }
+  },
+  {
+    name: "Alta Vista - POZ",
+    estado: "POZ",
+    url: "https://www.airbnb.co.ve/calendar/ical/t/9599c7826e2d4400a9724624038e7790.ics",
+    esteiUrl: "https://api.estei.app/api/calendars/2236655952-stay-17971747919621918949.ics",
+    capacity: 5,
+    rooms: 2,
+    baths: 2,
+    airbnbLink: "https://airbnb.co.ve/h/altavista1poz",
+    esteiLink: "https://estei.app/stay/17971747919621918949/profile",
+    airbnb: {
+      pricePerNight: 120,
+      cleaningFee: 40,
+      extraGuestFeePerNight: 10,
+      maxGuestsIncluded: 4,
+      discountWeek: 0,
+      discountMonth: 0,
+      platformFeePercentage: 0.1411
+    },
+    estei: {
+      pricePerNight: 150,
+      cleaningFee: 55,
+      platformFeePercentage: 0.15
+    }
   }
 ];
 

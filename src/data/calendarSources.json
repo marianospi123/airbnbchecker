@@ -170,5 +170,9 @@
   "Campo Alegre 2 - CCS": {
     "url": "https://www.airbnb.com/calendar/ical/1776213789880032160.ics?t=da23c68f1efb476dae5950a0d62a410b&locale=es-419",
     "esteiUrl": "https://api.estei.app/api/calendars/3984828803-stay-17964298172174975316.ics"
+  },
+  "Alta Vista - POZ": {
+    "url": "https://www.airbnb.co.ve/calendar/ical/t/9599c7826e2d4400a9724624038e7790.ics",
+    "esteiUrl": "https://api.estei.app/api/calendars/2236655952-stay-17971747919621918949.ics"
   }
 }
