@@ -282,32 +282,6 @@ const calendars = [
     },
   },
   {
-    name: "POZ",
-     estado: "POZ",
-    url: "https://www.airbnb.com/calendar/ical/1419766431038404560.ics?s=9fe0c131ba2c39be3af7230db3461881&locale=en",
-     esteiUrl:"https://estei.nyc3.digitaloceanspaces.com/stg/ical/2214294779-stay-17501850674216020372.ics",
-    capacity: 4,
-    rooms: 2,
-    baths: 2,
-    airbnbLink: "airbnb.com/h/poz",
-    esteiLink: "https://surl.lu/vszytm",
-    airbnb: {
-      pricePerNight: 75,
-      cleaningFee: 40,
-      extraGuestFeePerNight: 5,
-      maxGuestsIncluded: 2,
-      discountWeek: 0,
-      discountMonth: 0.15,
-      platformFeePercentage: 0.14
-    },
-    estei: {
-      pricePerNight: 100,
-      cleaningFee: 47,
-      platformFeePercentage: 0.15
-    },
-  },
-
-  {
     name: "Trinidad",
      estado: "Caracas",
     url: "https://www.airbnb.com/calendar/ical/776060327262601969.ics?s=cb72b5158ad102d5754c8e8f0e81f693&locale=en",
@@ -535,32 +509,6 @@ const calendars = [
       platformFeePercentage: 0.15
     },
   },
-  // ----------------------------- Poz (nuevo) -----------------------------
-  {
-    name: "Poz 3",
-    estado: "POZ",
-    url: "https://www.airbnb.com/calendar/ical/979794923757351625.ics?s=3d9e5476cfa447b17e55000fc0aab93b&locale=en",
-    capacity: 6,
-    rooms: 3,
-    baths: 2,
-    airbnbLink: "https://www.airbnb.com/l/x3VtyZDq",
-    esteiLink: "https://surl.li/scjhju",
-    airbnb: {
-      pricePerNight: 70,
-      cleaningFee: 40,
-      extraGuestFeePerNight: 5,
-      maxGuestsIncluded: 2,
-      discountWeek: 0.05,
-      discountMonth: 0.20,
-      platformFeePercentage: 0.14
-    },
-    estei: {
-      pricePerNight: 105,
-      cleaningFee: 47,
-      platformFeePercentage: 0.15
-    },
-  },
-
 
  {
   name: "Apartamento Panorámico con Planta Eléctrica y Pozo",
