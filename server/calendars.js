@@ -964,6 +964,56 @@ const calendars = [
       cleaningFee: 55,
       platformFeePercentage: 0.15
     }
+  },
+  {
+    name: "El Morro - Lecherías",
+    estado: "Lechería",
+    url: "https://www.airbnb.co.ve/calendar/ical/t/fa5e99e8299841a5b61f69ba082f8397.ics",
+    esteiUrl: "https://api.estei.app/api/calendars/398400959-stay-17971551666117500832.ics",
+    capacity: 6,
+    rooms: 2,
+    baths: 2,
+    airbnbLink: "https://airbnb.co.ve/h/elmorrolecheria",
+    esteiLink: "https://estei.app/stay/17971551666117500832/profile",
+    airbnb: {
+      pricePerNight: 90,
+      cleaningFee: 40,
+      extraGuestFeePerNight: 5,
+      maxGuestsIncluded: 2,
+      discountWeek: 0,
+      discountMonth: 0,
+      platformFeePercentage: 0.1411
+    },
+    estei: {
+      pricePerNight: 120,
+      cleaningFee: 55,
+      platformFeePercentage: 0.15
+    }
+  },
+  {
+    name: "Barcelona - Lecherías",
+    estado: "Lechería",
+    url: "https://www.airbnb.co.ve/calendar/ical/t/d814dbe5ca554bff9df8d90892800231.ics",
+    capacity: 6,
+    rooms: 2,
+    baths: 2,
+    airbnbLink: "https://airbnb.co.ve/h/barcelonalecheria",
+    esteiLink: "https://surl.li/BarcelonaLecheria",
+    airbnb: {
+      pricePerNight: 115,
+      cleaningFee: 45,
+      extraGuestFeePerNight: 5,
+      maxGuestsIncluded: 2,
+      discountWeek: 0,
+      discountMonth: 0,
+      platformFeePercentage: 0.1411
+    },
+    estei: {
+      pricePerNight: 145,
+      cleaningFee: 55,
+      platformFeePercentage: 0.15
+    },
+    observaciones: "Disponibilidad de Estéi pendiente de confirmar. El calendario consultado es el de Airbnb."
   }
 ];
 

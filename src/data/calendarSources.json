@@ -174,5 +174,12 @@
   "Alta Vista - POZ": {
     "url": "https://www.airbnb.co.ve/calendar/ical/t/9599c7826e2d4400a9724624038e7790.ics",
     "esteiUrl": "https://api.estei.app/api/calendars/2236655952-stay-17971747919621918949.ics"
+  },
+  "El Morro - Lecherías": {
+    "url": "https://www.airbnb.co.ve/calendar/ical/t/fa5e99e8299841a5b61f69ba082f8397.ics",
+    "esteiUrl": "https://api.estei.app/api/calendars/398400959-stay-17971551666117500832.ics"
+  },
+  "Barcelona - Lecherías": {
+    "url": "https://www.airbnb.co.ve/calendar/ical/t/d814dbe5ca554bff9df8d90892800231.ics"
   }
 }
